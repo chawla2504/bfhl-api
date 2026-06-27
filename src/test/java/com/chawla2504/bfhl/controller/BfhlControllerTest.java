@@ -29,7 +29,7 @@ class BfhlControllerTest {
         mockMvc.perform(get("/health"))
                 .andExpect(status().isOk())
                 .andExpect(jsonPath("$.is_success").value(true))
-                .andExpect(jsonPath("$.user_id").value("john_doe_17091999"));
+                .andExpect(jsonPath("$.user_id").value("tushar_chawla_25042005"));
     }
 
     @Test
@@ -41,11 +41,11 @@ class BfhlControllerTest {
                         .content(objectMapper.writeValueAsString(request)))
                 .andExpect(status().isOk())
                 .andExpect(jsonPath("$.is_success").value(true))
-                .andExpect(jsonPath("$.user_id").value("john_doe_17091999"))
+                .andExpect(jsonPath("$.user_id").value("tushar_chawla_25042005"))
                 .andExpect(jsonPath("$.odd_numbers[0]").value("1"))
                 .andExpect(jsonPath("$.even_numbers[0]").value("334"))
                 .andExpect(jsonPath("$.alphabets[0]").value("A"))
-                .andExpect(jsonPath("$.special_characters[0]").value("$"))
+                .andExpect(jsonPath("$.sepcial_characters[0]").value("$"))
                 .andExpect(jsonPath("$.sum").value("339"))
                 .andExpect(jsonPath("$.concat_string").value("Ra"));
     }

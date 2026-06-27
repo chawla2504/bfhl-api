@@ -13,7 +13,7 @@ public class BfhlProperties {
     private String rollNumber = "ABCD123";
 
     public String getUserId() {
-        return fullName.toLowerCase() + "_" + dob;
+        return fullName.toLowerCase().trim().replaceAll("\\s+", "_") + "_" + dob;
     }
 
     public String getFullName() {
