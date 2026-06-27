@@ -1,0 +1,10 @@
+services:
+  bfhl-api:
+    type: web
+    runtime: docker
+    name: bfhl-api
+    plan: free
+    healthCheckPath: /health
+    envVars:
+      - key: PORT
+        value: 8080
